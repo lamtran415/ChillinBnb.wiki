@@ -2,9 +2,8 @@
 
 ```js
 store = {
-  session: {},
+  session: {userData},
   spots: {
-      **spotData**
       address,
       avgRating,
       city,
@@ -19,7 +18,7 @@ store = {
       previewImage,
       price,
       state,
-      updatedAt
+      updatedAt,
       SpotImages: [imagesData],
       Owner: {
         ownerData,
