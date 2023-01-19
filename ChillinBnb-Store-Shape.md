@@ -2,13 +2,18 @@
 
 ```js
 store = {
-  session: {userData},
+  session: {
+    id,
+    username,
+    email,
+    firstName,
+    lastName
+  },
   spots: {
       address,
       avgRating,
       city,
       country,
-      createdAt,
       description,
       id,
       lat,
@@ -18,17 +23,29 @@ store = {
       previewImage,
       price,
       state,
+      createdAt
       updatedAt,
-      SpotImages: [imagesData],
+      SpotImages: [ {id, preview, url} ],
       Owner: {
-        ownerData,
+        id,
+        firstName,
+        lastName
       },
     },
   reviews: {
-        reviewData,
+        id,
+        review,
+        spotId,
+        stars,
+        userId,
+        createdAt,
+        updatedAt,
         User: {
-          userData,
-        }
+          id,
+          firstName,
+          lastName
+        },
+        ReviewImages: [ {id, url} ]
   }
 }
 ```
