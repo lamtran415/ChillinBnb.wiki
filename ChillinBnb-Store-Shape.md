@@ -4,7 +4,22 @@
 store = {
   session: {},
   spots: {
-      spotData,
+      **spotData**
+      address,
+      avgRating,
+      city,
+      country,
+      createdAt,
+      description,
+      id,
+      lat,
+      lng,
+      name,
+      ownerId,
+      previewImage,
+      price,
+      state,
+      updatedAt
       SpotImages: [imagesData],
       Owner: {
         ownerData,
