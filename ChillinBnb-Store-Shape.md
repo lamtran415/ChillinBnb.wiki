@@ -10,6 +10,7 @@ store = {
     lastName
   },
   spots: {
+    [spotId]: {
       address,
       avgRating,
       city,
@@ -31,8 +32,10 @@ store = {
         firstName,
         lastName
       },
+     }
     },
   reviews: {
+    [reviewId]: {
         id,
         review,
         spotId,
@@ -46,6 +49,7 @@ store = {
           lastName
         },
         ReviewImages: [ {id, url} ]
+    }
   }
 }
 ```
