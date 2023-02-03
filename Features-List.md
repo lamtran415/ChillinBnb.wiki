@@ -12,4 +12,4 @@
 
 ### Reviews
 - Users are allowed to create a new review for spot if they're not the owner of spot or have a review already
-- Review owners are allowed to delete their own review
+- Review owners are allowed to update/delete their own review
